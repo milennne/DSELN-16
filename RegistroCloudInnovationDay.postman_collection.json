@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "Registro Cloud Innovation Day",
+    "description": "Pruebas de la API serverless - Lab 16 AWS Lambda",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://19e5cq08el.execute-api.us-east-2.amazonaws.com/prod",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Registrar estudiante (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"E001\",\n  \"nombres\": \"Luis Ángel\",\n  \"apellidos\": \"Campos Valenzuela\",\n  \"correo\": \"luis.campos@tecsup.edu.pe\",\n  \"carrera\": \"Diseño y Desarrollo de Software\",\n  \"ciclo\": \"5\",\n  \"fechaRegistro\": \"2026-06-30\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/estudiantes",
+          "host": ["{{base_url}}"],
+          "path": ["estudiantes"]
+        }
+      }
+    },
+    {
+      "name": "2. Listar estudiantes (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/estudiantes",
+          "host": ["{{base_url}}"],
+          "path": ["estudiantes"]
+        }
+      }
+    },
+    {
+      "name": "3. Consultar estudiante por ID (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/estudiantes/E001",
+          "host": ["{{base_url}}"],
+          "path": ["estudiantes", "E001"]
+        }
+      }
+    },
+    {
+      "name": "4. Eliminar estudiante (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/estudiantes/E001",
+          "host": ["{{base_url}}"],
+          "path": ["estudiantes", "E001"]
+        }
+      }
+    }
+  ]
+}
