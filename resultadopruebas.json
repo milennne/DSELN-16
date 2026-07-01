@@ -1,0 +1,365 @@
+{
+  "info": {
+    "_postman_id": "6c20ff26-4f5a-4b94-af3d-ae09cfa0fe7d",
+    "name": "Registro Cloud Innovation Day",
+    "description": "Pruebas de la API serverless - Lab 16 AWS Lambda",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49212968",
+    "_collection_link": "https://go.postman.co/collection/49212968-6c20ff26-4f5a-4b94-af3d-ae09cfa0fe7d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "1. Registrar estudiante (POST)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"E001\",\n  \"nombres\": \"Luis Ángel\",\n  \"apellidos\": \"Campos Valenzuela\",\n  \"correo\": \"luis.campos@tecsup.edu.pe\",\n  \"carrera\": \"Diseño y Desarrollo de Software\",\n  \"ciclo\": \"5\",\n  \"fechaRegistro\": \"2026-06-30\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/estudiantes",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "estudiantes"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "1. Registrar estudiante (POST)",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"E001\",\n  \"nombres\": \"Luis Ángel\",\n  \"apellidos\": \"Campos Valenzuela\",\n  \"correo\": \"luis.campos@tecsup.edu.pe\",\n  \"carrera\": \"Diseño y Desarrollo de Software\",\n  \"ciclo\": \"5\",\n  \"fechaRegistro\": \"2026-06-30\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/estudiantes",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "estudiantes"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 01 Jul 2026 20:24:09 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "64"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-amzn-RequestId",
+              "value": "f4b41a17-0cd8-426b-80bf-d605f7457582"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "x-amz-apigw-id",
+              "value": "f1-YaF58CYcEURw="
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "OPTIONS,POST,GET,DELETE"
+            },
+            {
+              "key": "X-Amzn-Trace-Id",
+              "value": "Root=1-6a457768-473e4f0c7a9159b74e186738;Parent=165732748b9e4fdf;Sampled=0;Lineage=1:176bf077:0"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mensaje\": \"Estudiante registrado correctamente\",\n    \"id\": \"E001\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "2. Listar estudiantes (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/estudiantes",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "estudiantes"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "2. Listar estudiantes (GET)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/estudiantes",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "estudiantes"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 01 Jul 2026 20:25:13 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "207"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-amzn-RequestId",
+              "value": "3a5c61c7-397a-40b4-b98d-16c2ce7cf4be"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "x-amz-apigw-id",
+              "value": "f1-igG4wiYcEovQ="
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "OPTIONS,POST,GET,DELETE"
+            },
+            {
+              "key": "X-Amzn-Trace-Id",
+              "value": "Root=1-6a4577a9-0a122a30788640433e425d06;Parent=496b9f6f5e785ecf;Sampled=0;Lineage=1:176bf077:0"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"correo\": \"luis.campos@tecsup.edu.pe\",\n        \"ciclo\": \"5\",\n        \"apellidos\": \"Campos Valenzuela\",\n        \"fechaRegistro\": \"2026-06-30\",\n        \"id\": \"E001\",\n        \"carrera\": \"Diseño y Desarrollo de Software\",\n        \"nombres\": \"Luis Ángel\"\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "3. Consultar estudiante por ID (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/estudiantes/E001",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "estudiantes",
+            "E001"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "3. Consultar estudiante por ID (GET)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/estudiantes/E001",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "estudiantes",
+                "E001"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 01 Jul 2026 20:25:19 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "205"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-amzn-RequestId",
+              "value": "710b43f9-1268-4359-b9a5-030722d6b2a3"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "x-amz-apigw-id",
+              "value": "f1-jeH0UiYcEjkA="
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "OPTIONS,POST,GET,DELETE"
+            },
+            {
+              "key": "X-Amzn-Trace-Id",
+              "value": "Root=1-6a4577af-2eab85a8376fcd78368ea930;Parent=11a7686966e12be8;Sampled=0;Lineage=1:176bf077:0"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"correo\": \"luis.campos@tecsup.edu.pe\",\n    \"ciclo\": \"5\",\n    \"apellidos\": \"Campos Valenzuela\",\n    \"fechaRegistro\": \"2026-06-30\",\n    \"id\": \"E001\",\n    \"carrera\": \"Diseño y Desarrollo de Software\",\n    \"nombres\": \"Luis Ángel\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "4. Eliminar estudiante (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/estudiantes/E001",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "estudiantes",
+            "E001"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "4. Eliminar estudiante (DELETE)",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/estudiantes/E001",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "estudiantes",
+                "E001"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 01 Jul 2026 20:25:30 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "63"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-amzn-RequestId",
+              "value": "c50599da-6108-4689-8552-51bdfb65a44b"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Headers",
+              "value": "Content-Type"
+            },
+            {
+              "key": "x-amz-apigw-id",
+              "value": "f1-lKGH4CYcEd_g="
+            },
+            {
+              "key": "Access-Control-Allow-Methods",
+              "value": "OPTIONS,POST,GET,DELETE"
+            },
+            {
+              "key": "X-Amzn-Trace-Id",
+              "value": "Root=1-6a4577ba-41ddf712267ee64d0f5b3ca3;Parent=31355884bfa8540f;Sampled=0;Lineage=1:176bf077:0"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"mensaje\": \"Estudiante eliminado correctamente\",\n    \"id\": \"E001\"\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://19e5cq08el.execute-api.us-east-2.amazonaws.com/prod",
+      "type": "string"
+    }
+  ]
+}
